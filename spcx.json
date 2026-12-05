@@ -1,1 +1,15 @@
-{}
+{
+ "ticker": "SPCX",
+ "latest": {
+  "date": "2026-12-04",
+  "close": 132.01
+ },
+ "valuation": null,
+ "valuation_date": "2026-12-11",
+ "checked": "2026-12-05T08:13:11Z",
+ "sources": [
+  "Nasdaq historical quotes (exchange figure)",
+  "Yahoo Finance (check; must agree to the cent)"
+ ],
+ "note": "End-of-day historical closing price for a university course page. Not for trading."
+}
