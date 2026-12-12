@@ -1,12 +1,15 @@
 {
  "ticker": "SPCX",
  "latest": {
-  "date": "2026-12-10",
-  "close": 139.22
+  "date": "2026-12-11",
+  "close": 144.76
  },
- "valuation": null,
+ "valuation": {
+  "date": "2026-12-11",
+  "close": 144.76
+ },
  "valuation_date": "2026-12-11",
- "checked": "2026-12-11T22:30:19Z",
+ "checked": "2026-12-12T04:21:31Z",
  "sources": [
   "Nasdaq historical quotes (exchange figure)",
   "Yahoo Finance (check; must agree to the cent)"
